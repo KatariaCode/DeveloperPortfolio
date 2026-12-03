@@ -1,0 +1,51 @@
+=== ls -la ~ ===
+total 20
+drwxr-x--- 16 ubuntu ubuntu  420 Dec  3 20:21 .
+drwxr-xr-x  1 root   root     80 Dec  3 19:45 ..
+-rw-r--r--  1 ubuntu ubuntu  220 Dec  3 19:45 .bash_logout
+-rw-r--r--  1 ubuntu ubuntu 3771 Dec  3 19:45 .bashrc
+drwx------ 14 ubuntu ubuntu  320 Dec  3 20:02 .cache
+drwxr-xr-x 13 ubuntu ubuntu  340 Dec  3 20:20 .config
+-rw-------  1 ubuntu ubuntu   72 Dec  3 20:21 .git-credentials
+-rw-rw-r--  1 ubuntu ubuntu   94 Dec  3 19:55 .gitconfig
+drwx------  2 ubuntu ubuntu   40 Dec  3 19:45 .gvfs
+drwx------  4 ubuntu ubuntu   80 Dec  3 19:46 .local
+-rw-r--r--  1 ubuntu ubuntu  807 Dec  3 19:45 .profile
+drwxr-xr-x  2 ubuntu ubuntu   60 Dec  3 19:45 Desktop
+drwxrwxr-x  8 ubuntu ubuntu  200 Dec  3 19:57 DeveloperPortfolio
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Documents
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Downloads
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Music
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Pictures
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Public
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Templates
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 19:47 Videos
+drwx------  6 ubuntu ubuntu  120 Dec  3 19:47 snap
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.3  26400 14364 ?        Ss   19:45   0:04 /sbin/init splash --- auto automatic-ubiquity noprompt
+root           2  0.0  0.0      0     0 ?        S    19:45   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    19:45   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   19:45   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   19:45   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   19:45   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   19:45   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   19:45   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   19:45   0:00 [kworker/0:0H-kblockd]
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           387M  4.2M  383M   2% /run
+/dev/sr1        6.1G  6.1G     0 100% /cdrom
+/cow            1.9G  496M  1.5G  26% /
+tmpfs           1.9G  8.0K  1.9G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.9G  3.7M  1.9G   1% /tmp
+tmpfs           387M  140K  387M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       3.0Gi       198Mi       541Mi       1.2Gi       813Mi
+Swap:             0B          0B          0B
