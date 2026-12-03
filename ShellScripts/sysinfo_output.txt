@@ -1,0 +1,10 @@
+=== Naman Kataria | Roll No: Tumhara Roll Number | Thu Dec  3 08:31:47 PM UTC 2026 ===
+CPU Model: Intel(R) Core(TM) 5 210H
+CPU Cores: 2
+Memory Total: 3.8Gi  Used: 3.0Gi
+Top 3 processes by CPU:
+USER %CPU% COMMAND
+ubuntu 100% ps
+ubuntu 16.6% /bin/bash
+ubuntu 12.3% /usr/bin/gnome-shell
+Report generated successfully.
