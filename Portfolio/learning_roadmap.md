@@ -14,4 +14,4 @@
 - Specialisation track: Full-Stack
 
 ## Certification (before end of Semester 2)
-- Koi ek certification ka naam
+- GitHub Foundations Certification
